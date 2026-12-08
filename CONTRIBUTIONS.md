@@ -91,6 +91,7 @@ This is a selection of merged work and open pull requests. [Back to the profile]
 
 ### Backend infrastructure
 
+- **[Flysystem #1945](https://github.com/thephpleague/flysystem/pull/1945)** stops the checksum fallback from returning a fragment's hash when a stream read ends before EOF.
 - **[Doctrine DBAL #7670](https://github.com/doctrine/dbal/pull/7670)** prevents correctly bound queries from failing when a quoted SQL Server identifier contains an escaped closing bracket and a question mark.
 - **[Guzzle PSR-7 #943](https://github.com/guzzle/psr7/pull/943)** preserves cached bytes when a remote stream times out, preventing data loss when reads or copies resume.
 - **[ReactPHP HTTP #561](https://github.com/reactphp/http/pull/561)** releases discarded response streams before following redirects, preventing connections from staying open after a streaming request completes.
