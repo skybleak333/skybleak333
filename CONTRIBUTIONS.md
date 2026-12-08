@@ -91,5 +91,6 @@ This is a selection of merged work and open pull requests. [Back to the profile]
 
 ### Backend infrastructure
 
+- **[Bunny #248](https://github.com/jakubkulhan/bunny/pull/248)** closes a server-rejected channel before resuming its waiting caller, preventing a subsequent command from being written to that closed channel.
 - **[php-amqplib#1248](https://github.com/php-amqplib/php-amqplib/pull/1248)**: fixes [#1227](https://github.com/php-amqplib/php-amqplib/issues/1227) in the main PHP AMQP client. The heartbeat check counted the client's own writes, so a consumer whose network dropped never noticed. Reproduced with toxiproxy; opt-in, so proxies that send heartbeats differently (AMQProxy before 3.2.1) aren't affected.
 - **[vyuldashev/laravel-queue-rabbitmq#680](https://github.com/vyuldashev/laravel-queue-rabbitmq/pull/680)**: fixes `rabbitmq:consume` for the Worker API changes in Laravel 11.52+, 12.59+ and 13.x. With the released v15.0.2 it doesn't process jobs on Laravel 13.31+. [#684](https://github.com/vyuldashev/laravel-queue-rabbitmq/pull/684) builds on it: in maintenance mode a paused `rabbitmq:consume` ignored SIGTERM, `queue:restart` and `--max-time`.
