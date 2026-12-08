@@ -91,6 +91,7 @@ This is a selection of merged work and open pull requests. [Back to the profile]
 
 ### Backend infrastructure
 
+- **[Guzzle PSR-7 #943](https://github.com/guzzle/psr7/pull/943)** preserves cached bytes when a remote stream times out, preventing data loss when reads or copies resume.
 - **[ReactPHP HTTP #561](https://github.com/reactphp/http/pull/561)** releases discarded response streams before following redirects, preventing connections from staying open after a streaming request completes.
 - **[Bunny #248](https://github.com/jakubkulhan/bunny/pull/248)** closes a server-rejected channel before resuming its waiting caller, preventing a subsequent command from being written to that closed channel.
 - **[php-amqplib#1248](https://github.com/php-amqplib/php-amqplib/pull/1248)**: fixes [#1227](https://github.com/php-amqplib/php-amqplib/issues/1227) in the main PHP AMQP client. The heartbeat check counted the client's own writes, so a consumer whose network dropped never noticed. Reproduced with toxiproxy; opt-in, so proxies that send heartbeats differently (AMQProxy before 3.2.1) aren't affected.
