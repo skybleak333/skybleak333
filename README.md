@@ -4,7 +4,7 @@ Senior PHP and Laravel engineer based in Valencia, Spain. I build backends for A
 
 ## Try my projects
 
-**[Memory Policy Audit](https://github.com/skybleak333/memory-policy-audit)** checks which policy text and citations reach an AI agent. The PDF example shows the 14-day rule the agent receives beside page 2 of the original, and marks the seven-day rule as superseded.
+**[Memory Policy Audit 0.10](https://github.com/skybleak333/memory-policy-audit/releases/tag/v0.10.0)** checks which policy text and citations reach an AI agent. The PDF example shows the 14-day rule the agent receives beside page 2 of the original, and marks the seven-day rule as superseded.
 
 [Run the PDF example](https://skybleak333.github.io/memory-policy-audit/?example=pdf#local-audit) · [Verify the decision and PDF](https://skybleak333.github.io/memory-policy-audit/?verify=pdf#verify-decision) · [Compare a PDF reprint](https://skybleak333.github.io/memory-policy-audit/?compare=pdf-reprint#compare-decisions) · [Run the nine evaluation cases](https://skybleak333.github.io/memory-policy-audit/#evaluation) · [Open Agentic Web catalog](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md#agentic-websites)
 
