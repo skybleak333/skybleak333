@@ -15,7 +15,7 @@ Senior PHP and Laravel engineer based in Valencia, Spain. I build backends for A
 
 ## Merged contributions
 
-By merged pull requests from 24 September to 24 December 2026, I'm 1st in the OpenAI PHP client, 2nd in Carbon and graphql-php, 3rd in Rector and 3rd of 298 in Symfony. [All places](https://github.com/skybleak333/skybleak333/blob/main/CONTRIBUTIONS.md)
+By merged pull requests from 24 September to 24 December 2026, I'm 1st in the OpenAI PHP client, 2nd in Carbon and graphql-php, 3rd in Rector and, with 102 pull requests, 3rd of 302 in Symfony. [All places](https://github.com/skybleak333/skybleak333/blob/main/CONTRIBUTIONS.md)
 
 - **Hindsight** kept my fix and regression tests for restore retries that could delete a replacement bank, and for embedding migrations that mixed vectors from two models. I also co-authored a fix for duplicate facts. [Restore retries](https://github.com/hindsightai/hindsight/pull/7084) · [Embedding migration](https://github.com/vectorize-io/hindsight/pull/6509) · [Duplicate facts](https://github.com/vectorize-io/hindsight/commit/7c54d7cba6ec7a50078fae8669c55c424d0363d1)
 - **OpenAI PHP** reads streamed responses whose JSON spans several SSE data fields. I also added parsed vector-store file text, context compaction and request-scoped tracing headers. [Streaming](https://github.com/openai-php/client/pull/870) · [Parsed file text](https://github.com/openai-php/client/pull/865) · [Compaction](https://github.com/openai-php/client/pull/845) · [Tracing](https://github.com/openai-php/client/pull/864)
