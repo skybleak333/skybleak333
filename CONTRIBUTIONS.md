@@ -2,20 +2,23 @@
 
 This is a selection of merged work and open pull requests. [Back to the profile](https://github.com/skybleak333).
 
-By merged pull requests from 24 September to 24 December 2026, without bots:
+By merged pull requests from 27 September to 27 December 2026, without bots:
 
 | Project | Place | Merged |
 | --- | --- | --- |
-| [Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 3rd of 304 | 118 |
-| [Rector](https://github.com/rectorphp/rector-src/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 3rd of 40 | 67 |
-| [OpenAI PHP client](https://github.com/openai-php/client/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 1st of 11 | 26 |
-| [CakePHP](https://github.com/cakephp/cakephp/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 8th of 37 | 17 |
-| [Symfony AI](https://github.com/symfony/ai/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 4th of 70, shared | 15 |
-| [Psalm](https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 9th of 87 | 17 |
-| [PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 4th of 41 | 21 |
+| [Symfony](https://github.com/symfony/symfony/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 3rd of 313 | 145 |
+| [Rector](https://github.com/rectorphp/rector-src/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 3rd of 41 | 69 |
+| [OpenAI PHP client](https://github.com/openai-php/client/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 1st of 15 | 26 |
+| [PHP CS Fixer](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 3rd of 45, shared | 25 |
+| [CakePHP](https://github.com/cakephp/cakephp/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 7th of 35 | 18 |
+| [Psalm](https://github.com/vimeo/psalm/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 9th of 86 | 17 |
+| [Symfony AI](https://github.com/symfony/ai/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 4th of 72, shared | 15 |
+| [Filament](https://github.com/filamentphp/filament/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 6th of 120, shared | 12 |
+| [wallabag](https://github.com/wallabag/wallabag/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 6th of 34 | 10 |
 | [graphql-php](https://github.com/webonyx/graphql-php/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 2nd of 20 | 9 |
 | [Carbon](https://github.com/CarbonPHP/carbon/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 2nd of 21 | 9 |
 | [Monolog](https://github.com/Seldaek/monolog/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 2nd of 23 | 7 |
+| [API Platform](https://github.com/api-platform/core/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 4th of 41 | 7 |
 | [Twig](https://github.com/twigphp/Twig/pulls?q=is%3Apr+author%3Askybleak333+is%3Amerged) | 5th of 24 | 5 |
 
 ## Merged work
